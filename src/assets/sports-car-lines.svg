@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 320" fill="none" stroke="#F4B400" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+  <!-- Aerodynamic lines of a modern sportscar -->
+  
+  <!-- Main silhouette -->
+  <path d="M 80,240 
+           C 110,240 130,232 150,225 
+           C 170,218 190,200 215,200 
+           C 260,200 290,220 330,220 
+           C 380,220 430,180 470,150 
+           C 510,120 560,95 620,95 
+           C 700,95 780,125 830,160 
+           C 860,180 890,205 910,210 
+           C 930,212 950,208 960,200 
+           C 965,196 970,196 970,205 
+           C 970,215 955,230 940,235 
+           C 915,245 890,245 865,245" />
+
+  <!-- Front wheel arch -->
+  <path d="M 155,236 C 155,190 235,190 235,236" />
+  
+  <!-- Underbody -->
+  <path d="M 235,242 L 725,242" stroke-dasharray="8, 4" />
+
+  <!-- Rear wheel arch -->
+  <path d="M 725,236 C 725,190 805,190 805,236" />
+
+  <!-- Side character line (swage line) -->
+  <path d="M 240,208 C 340,208 420,212 500,214 C 610,217 710,210 780,202" stroke-opacity="0.6" stroke-width="1" />
+  <path d="M 330,185 C 440,182 550,172 660,160 C 730,152 790,140 820,130" stroke-opacity="0.4" stroke-width="1" />
+  <path d="M 520,120 C 580,118 640,112 680,105" stroke-opacity="0.3" stroke-width="1" />
+
+  <!-- Front Wheel details -->
+  <circle cx="195" cy="236" r="30" stroke-width="2" />
+  <circle cx="195" cy="236" r="12" stroke-width="1" stroke-dasharray="2, 2" />
+  
+  <!-- Rear Wheel details -->
+  <circle cx="765" cy="236" r="30" stroke-width="2" />
+  <circle cx="765" cy="236" r="12" stroke-width="1" stroke-dasharray="2, 2" />
+</svg>
