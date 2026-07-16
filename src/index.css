@@ -321,4 +321,8 @@ h1, h2, h3, h4, h5, h6 {
     width: 100% !important; /* Restaura largura total no mobile */
     padding: calc(var(--navbar-height) + 20px) 16px 30px 16px !important;
   }
+  
+  .main-content.full-width {
+    padding: 0 !important;
+  }
 }

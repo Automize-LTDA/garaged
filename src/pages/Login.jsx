@@ -48,7 +48,7 @@ const Login = ({ onLogin }) => {
           <img 
             src="/logo.png" 
             alt="GARAGED Estética Automotiva" 
-            style={{ height: '85px', maxWidth: '100%', objectFit: 'contain', display: 'block', margin: '0 auto' }} 
+            className="login-logo-img"
           />
         </div>
 
@@ -58,21 +58,12 @@ const Login = ({ onLogin }) => {
         </div>
 
         {error && (
-          <div style={{ 
-            background: 'rgba(239, 68, 68, 0.1)', 
-            border: '1px solid rgba(239, 68, 68, 0.2)', 
-            color: 'var(--color-danger)', 
-            padding: '12px', 
-            borderRadius: '8px', 
-            fontSize: '0.85rem', 
-            marginBottom: '20px',
-            textAlign: 'center'
-          }}>
+          <div className="login-error">
             {error}
           </div>
         )}
 
-        <form onSubmit={handleSubmit} style={{ display: 'flex', flexDirection: 'column', gap: '16px' }}>
+        <form onSubmit={handleSubmit} className="login-form">
           <div className="form-group" style={{ marginBottom: 0 }}>
             <label htmlFor="username">Usuário</label>
             <div style={{ position: 'relative' }}>
@@ -117,7 +108,7 @@ const Login = ({ onLogin }) => {
           </button>
         </form>
         
-        <div style={{ marginTop: '24px', textAlign: 'center', fontSize: '0.8rem', color: 'var(--text-muted)' }}>
+        <div className="login-footer">
           <a 
             href="https://automizesistemas.vercel.app/" 
             target="_blank" 

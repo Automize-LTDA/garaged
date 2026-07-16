@@ -25,6 +25,20 @@ function App() {
     }
   }, []);
 
+  useEffect(() => {
+    if (!user) {
+      document.body.classList.add('login-active');
+      document.documentElement.classList.add('login-active');
+    } else {
+      document.body.classList.remove('login-active');
+      document.documentElement.classList.remove('login-active');
+    }
+    return () => {
+      document.body.classList.remove('login-active');
+      document.documentElement.classList.remove('login-active');
+    };
+  }, [user]);
+
   const handleLogin = (userData) => {
     setUser(userData);
   };
@@ -45,7 +59,7 @@ function App() {
 
   return (
     <Router>
-      <div className="layout-wrapper">
+      <div className={`layout-wrapper ${!user ? 'login-layout' : ''}`}>
         <Navbar 
           onToggleSidebar={toggleSidebar} 
           isMobileOpen={isMobileSidebarOpen}
